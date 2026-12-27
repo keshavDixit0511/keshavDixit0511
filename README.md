@@ -27,4 +27,4 @@ I'm currently studying data structures, algorithms and system design.
 
 <a href="https://github.com/keshavDixit0511?tab=overview"><img src="assets/activity.svg" alt="GitHub contribution calendar for the past year" width="100%"></a>
 
-<p>Working with Java and React? <a href="https://www.linkedin.com/in/keshav-dixit-1503b1233/">Connect with me on LinkedIn ↗</a></p>
+<p>Working with Java and React? <a href="https://www.linkedin.com/in/keshavdixitdev/">Connect with me on LinkedIn ↗</a></p>
