@@ -8,7 +8,7 @@ I'm currently studying data structures, algorithms and system design.
 
 <table><tr>
 <td width="33%" valign="top"><a href="https://github.com/keshavDixit0511/WealthOS"><img src="assets/WealthOS.svg" alt="REACT NATIVE   /   SQLITE" width="100%"><br><strong>WealthOS ↗</strong></a><p>Track goals, set reminders and export progress. Data stays on the device.</p></td>
-<td width="33%" valign="top"><img src="assets/HeartLink.svg" alt="ANIMATED LETTERS   /   WEB" width="100%"><br><strong>HeartLink</strong><p>Turn a personal note and up to six photos into an animated letter to share.</p></td>
+<td width="33%" valign="top"><a href="https://github.com/keshavDixit0511/romantic-site"><img src="assets/HeartLink.svg" alt="ANIMATED LETTERS   /   WEB" width="100%"><br><strong>HeartLink ↗</strong></a><p>Turn a personal note and up to six photos into an animated letter to share.</p></td>
 <td width="33%" valign="top"><a href="https://github.com/keshavDixit0511/video-editing-engine-ai"><img src="assets/ReelsStudio.svg" alt="VIDEO EDITING   /   WINDOWS" width="100%"><br><strong>Reels Studio ↗</strong></a><p>Turn a talking-head video into a vertical short with automatic cuts and timed captions.</p></td>
 </tr></table>
 
