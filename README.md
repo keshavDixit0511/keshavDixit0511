@@ -8,8 +8,8 @@ I'm currently studying data structures, algorithms and system design.
 
 <table><tr>
 <td width="33%" valign="top"><a href="https://github.com/keshavDixit0511/WealthOS"><img src="assets/WealthOS.svg" alt="REACT NATIVE   /   SQLITE" width="100%"><br><strong>WealthOS ↗</strong></a><p>Track goals, set reminders and export progress. Data stays on the device.</p></td>
-<td width="33%" valign="top"><a href="https://github.com/keshavDixit0511/CarePlus"><img src="assets/CarePlus.svg" alt="WEB   /   HEALTHCARE" width="100%"><br><strong>CarePlus ↗</strong></a><p>A healthcare tutorial project exploring patient registration and appointment scheduling.</p></td>
-<td width="33%" valign="top"><a href="https://github.com/keshavDixit0511/25DaysOfJava"><img src="assets/25DaysOfJava.svg" alt="JAVA   /   PRACTICE" width="100%"><br><strong>25 Days of Java ↗</strong></a><p>My Java practice repository, with exercises organized around a 25-day challenge.</p></td>
+<td width="33%" valign="top"><img src="assets/HeartLink.svg" alt="ANIMATED LETTERS   /   WEB" width="100%"><br><strong>HeartLink</strong><p>Turn a personal note and up to six photos into an animated letter to share.</p></td>
+<td width="33%" valign="top"><a href="https://github.com/keshavDixit0511/video-editing-engine-ai"><img src="assets/ReelsStudio.svg" alt="VIDEO EDITING   /   WINDOWS" width="100%"><br><strong>Reels Studio ↗</strong></a><p>Turn a talking-head video into a vertical short with automatic cuts and timed captions.</p></td>
 </tr></table>
 
 <h2>Tools I use</h2>
